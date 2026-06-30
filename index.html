@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amd Studio — Salon de coiffure & Barbershop haut de gamme à Saint-Omer. Coupes, barbe, dégradés. Note 4.9/5 sur 108 avis. Réservez en ligne.">
+  <meta name="theme-color" content="#1A1A1A">
+  <title>Amd Studio — Salon de coiffure & Barbershop | Saint-Omer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#accueil" class="nav__logo">AMD Studio</a>
+      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#accueil" class="nav__link">Accueil</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#galerie" class="nav__link">Galerie</a></li>
+        <li><a href="#localisation" class="nav__link">Localisation</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li>
+          <a href="https://www.planity.com/amd-studio-62500-saint-omer" class="nav__cta" target="_blank" rel="noopener noreferrer">
+            Réserver
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="accueil" class="hero">
+    <div class="hero__media">
+      <img
+        src="/images/salon-mirror.webp"
+        alt="Intérieur luxueux Amd Studio — fauteuils dorés et sol en marbre noir"
+        class="hero__img"
+        fetchpriority="high"
+      >
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__tag">Saint-Omer · Pas-de-Calais</div>
+      <h1 class="hero__title">AMD<br>Studio</h1>
+      <p class="hero__sub">Salon de coiffure &amp; Barbershop</p>
+      <div class="hero__rating" aria-label="Note 4.9 sur 5 basée sur 108 avis">
+        <div class="hero__stars" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#C9A96E"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#C9A96E"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#C9A96E"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#C9A96E"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#C9A96E"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <span class="hero__rating-text">4.9 &middot; 108 avis</span>
+      </div>
+      <a
+        href="https://www.planity.com/amd-studio-62500-saint-omer"
+        class="btn btn--gold"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Prendre rendez-vous
+      </a>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Défiler vers le bas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ===================== À PROPOS ===================== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about__inner reveal">
+        <div class="about__badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#C9A96E" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>4.9 / 5 &nbsp;&middot;&nbsp; 108 avis Google</span>
+        </div>
+        <h2 class="about__title">L'excellence au cœur<br>de Saint-Omer</h2>
+        <p class="about__text">
+          Amd Studio est votre destination premium pour des coupes et soins barbier d'exception.
+          Dans un cadre luxueux alliant marbres noirs et fauteuils dorés, notre équipe passionnée
+          met son expertise au service de chaque client — hommes, jeunes et enfants.
+          Une expérience inoubliable, à chaque visite.
+        </p>
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-value">4.9</span>
+            <span class="about__stat-label">Note moyenne</span>
+          </div>
+          <div class="about__stat-divider" aria-hidden="true"></div>
+          <div class="about__stat">
+            <span class="about__stat-value">108</span>
+            <span class="about__stat-label">Avis clients</span>
+          </div>
+          <div class="about__stat-divider" aria-hidden="true"></div>
+          <div class="about__stat">
+            <span class="about__stat-value">5.0</span>
+            <span class="about__stat-label">Qualité prestation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ce que nous proposons</span>
+        <h2 class="section-title">Nos Services</h2>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+              <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Coupe Homme</h3>
+          <p class="service-card__desc">Coupe précise et personnalisée, adaptée à votre morphologie et vos envies.</p>
+          <div class="service-card__price">20 €</div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Forfait Coupe + Barbe</h3>
+          <p class="service-card__desc">La combinaison parfaite pour un look soigné de la tête au bas du visage.</p>
+          <div class="service-card__price">25 €</div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 4 23 10 17 10"/>
+              <polyline points="1 20 1 14 7 14"/>
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Coupe Transformation</h3>
+          <p class="service-card__desc">Pour les cheveux avec plus de 3 mois de repousse — résultat spectaculaire garanti.</p>
+          <div class="service-card__price">30 €</div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/>
+              <line x1="16" y1="8" x2="2" y2="22"/>
+              <line x1="17.5" y1="15" x2="9" y2="15"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Dégradé de Barbe</h3>
+          <p class="service-card__desc">Dégradé précis avec traçage soigné pour un style de barbe affirmé et maîtrisé.</p>
+          <div class="service-card__price">15 €</div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Coupe Enfant</h3>
+          <p class="service-card__desc">Pour les plus jeunes, une coupe douce et soignée dans un espace bienveillant.</p>
+          <div class="service-card__price">à partir de 10 €</div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Forfait Transformation + Barbe</h3>
+          <p class="service-card__desc">Notre prestation premium complète pour une métamorphose totale du look.</p>
+          <div class="service-card__price">40 €</div>
+        </article>
+
+      </div>
+
+      <div class="services__cta reveal">
+        <a
+          href="https://www.planity.com/amd-studio-62500-saint-omer"
+          class="btn btn--outline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Voir tous les tarifs &amp; réserver
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIE ===================== -->
+  <section id="galerie" class="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nos réalisations</span>
+        <h2 class="section-title">La Galerie</h2>
+      </div>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item reveal">
+        <img src="/images/salon-main.webp" alt="Intérieur Amd Studio — rangée de fauteuils dorés" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/chaises-or.webp" alt="Fauteuils de barbier dorés en perspective — Amd Studio" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/salon-jour.webp" alt="Salon Amd Studio vue de jour — accueil lumineux" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/coupe-profil.webp" alt="Coupe homme élégante — profil sur mur végétal" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/coupe-undercut.webp" alt="Coupe undercut avec design gravé précis" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/coupe-dreadlocks.webp" alt="Travail sur dreadlocks — technique experte" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/coupe-garcon.webp" alt="Coupe garçon — résultat net et soigné" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/coupe-jeune.webp" alt="Coupe jeune homme — finition impeccable" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="/images/facade.webp" alt="Façade Amd Studio — 137 Rue de Dunkerque, Saint-Omer" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RÉSERVATION ===================== -->
+  <section id="reservation" class="booking">
+    <div class="container">
+      <div class="booking__inner reveal">
+        <span class="section-tag section-tag--gold">Agenda en temps réel</span>
+        <h2 class="booking__title">Réservez votre<br>rendez-vous</h2>
+        <p class="booking__text">
+          Accédez à notre agenda en temps réel et choisissez le créneau qui vous convient.
+          Réservation en ligne 24h/24, confirmation immédiate et gratuite.
+        </p>
+        <a
+          href="https://www.planity.com/amd-studio-62500-saint-omer"
+          class="btn btn--light"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Réserver maintenant
+        </a>
+        <p class="booking__trust">Gratuit &nbsp;&middot;&nbsp; Paiement sur place &nbsp;&middot;&nbsp; Confirmation immédiate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCALISATION ===================== -->
+  <section id="localisation" class="location">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Où nous trouver</span>
+        <h2 class="section-title">Nous trouver</h2>
+        <p class="section-subtitle">137 Rue de Dunkerque &mdash; 62500 Saint-Omer</p>
+      </div>
+    </div>
+    <div class="location__map reveal">
+      <iframe
+        src="https://maps.google.com/maps?q=137+Rue+de+Dunkerque,+62500+Saint-Omer,+France&hl=fr&z=16&output=embed"
+        width="100%"
+        height="480"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Localisation Amd Studio — 137 Rue de Dunkerque, 62500 Saint-Omer"
+      ></iframe>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <div class="footer__logo">AMD Studio</div>
+          <p class="footer__tagline">Salon de coiffure &amp; Barbershop<br>Saint-Omer, Pas-de-Calais</p>
+          <div class="footer__rating">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#C9A96E" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span>4.9 &middot; 108 avis Google</span>
+          </div>
+          <div class="footer__social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Notre page Instagram" class="footer__social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Notre page Facebook" class="footer__social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__list">
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <address style="font-style:normal;">137 Rue de Dunkerque<br>62500 Saint-Omer</address>
+            </li>
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.47 2 2 0 0 1 3.54 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <a href="tel:+33321384752">+33 3 21 38 47 52</a>
+            </li>
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <a href="mailto:contact@amdstudio.fr">contact@amdstudio.fr</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Horaires</h4>
+          <ul class="footer__hours">
+            <li><span>Lundi</span><span>09:00 – 19:00</span></li>
+            <li><span>Mardi</span><span>09:00 – 19:00</span></li>
+            <li><span>Mercredi</span><span>09:00 – 19:00</span></li>
+            <li><span>Jeudi</span><span>09:00 – 19:00</span></li>
+            <li><span>Vendredi</span><span>09:00 – 19:00</span></li>
+            <li><span>Samedi</span><span>09:00 – 19:00</span></li>
+            <li class="footer__closed"><span>Dimanche</span><span>Fermé</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Amd Studio &mdash; Tous droits réservés</p>
+        <p>Réservez sur <a href="https://www.planity.com/amd-studio-62500-saint-omer" target="_blank" rel="noopener noreferrer">Planity</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
